@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<AssemblyName>DoenaSoft.CalculateAudioBookRunningTimes</AssemblyName>
@@ -25,8 +25,8 @@
 		<PublishRepositoryUrl>true</PublishRepositoryUrl>
 		<IncludeSymbols>true</IncludeSymbols>
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
-		<Version>1.0.5</Version>
-		<FileVersion>1.0.5</FileVersion>
+		<Version>1.0.6</Version>
+		<FileVersion>1.0.6</FileVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -36,7 +36,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="DoenaSoft.AbstractionLayer.UI" Version="2.0.8" />
-		<PackageReference Include="DoenaSoft.MediaInfoHelper" Version="3.3.0" />
+		<PackageReference Include="DoenaSoft.MediaInfoHelper" Version="3.3.1" />
 	</ItemGroup>
 
 </Project>
