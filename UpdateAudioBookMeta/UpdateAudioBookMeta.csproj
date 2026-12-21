@@ -12,7 +12,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-	  <PackageReference Include="DoenaSoft.CalculateAudioBookRunningTimes" Version="1.0.5" />
+	  <ProjectReference Include="..\CalculateAudioBookRunningTimesLib\CalculateAudioBookRunningTimesLib.csproj" />
 	</ItemGroup>
 
 </Project>
